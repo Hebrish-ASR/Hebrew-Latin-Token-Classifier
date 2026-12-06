@@ -311,7 +311,7 @@ teudat petira,documents,active,,,round2:deepseek-flash,teudat petirah
 teudat toshav,documents,active,,,round2:deepseek-flash,
 teudat zehut,documents,active,,,english-hebrew-mixed-sentences,
 bagrut,education,active,,,round2:deepseek-flash,
-beit sefer,education,active,,,round2:deepseek-flash,
+beit sefer,education,active,,,round2:deepseek-flash,bet sefer|beis sefer|beit-sefer
 chug,education,ambiguous,english_homograph,,round2:deepseek-flash,khug|hug
 chugim,education,active,,,round2:deepseek-flash,khugim|hugim
 gan,education,active,,,english-hebrew-mixed-sentences,
@@ -538,7 +538,7 @@ zhug,food_shopping,active,,,generated:deepseek-flash,
 balagan,general,active,,,english-hebrew-mixed-sentences,
 chool,general,active,,,english-hebrew-mixed-sentences,khool|hool
 matzav,general,active,,,english-hebrew-mixed-sentences,matsav|mazav
-beit din,government,active,,,round2:deepseek-flash,
+beit din,government,active,,,round2:deepseek-flash,bet din|beth din|beis din|bais din|beit-din
 beit mishpat,government,active,,,round2:deepseek-flash,
 lishkat ta'asuka,government,active,,,round2:deepseek-flash,lishkat taasuka|lishkat taasukah
 magav,government,active,,,round2:deepseek-flash,
@@ -712,7 +712,6 @@ teka,home_utilities,active,,,generated:deepseek-flash,tekah
 tzalachat,home_utilities,active,,,generated:deepseek-flash,tzalakhat|tzalahat|tsalachat|zalachat
 tzinor,home_utilities,active,,,generated:deepseek-flash,tsinor|zinor
 tzintzenet,home_utilities,active,,,generated:deepseek-flash,tsintsenet|zinzenet
-bet din,immigration,ambiguous,english_homograph,,round2:deepseek-flash,
 darkon,immigration,active,,,round2:deepseek-flash,
 diyur,immigration,active,,,round2:deepseek-flash,
 ezrach,immigration,active,,,round2:deepseek-flash,ezrac|ezrakh|ezrah
@@ -908,8 +907,8 @@ zeved habat,religious,active,,,round2:deepseek-flash,
 arba minim,religious_calendar,active,,,generated:deepseek-flash,
 aveilut,religious_calendar,active,,,generated:deepseek-flash,
 baal teshuva,religious_calendar,active,,,generated:deepseek-flash,baal teshuvah
-beit knesset,religious_calendar,active,,,generated:deepseek-flash,
-beit midrash,religious_calendar,active,,,generated:deepseek-flash,beit midras
+beit knesset,religious_calendar,active,,,generated:deepseek-flash,bet knesset|beth knesset|beis knesset|beit-knesset
+beit midrash,religious_calendar,active,,,generated:deepseek-flash,beit midras|bet midrash|beth midrash|beis midrash|beis medrash|beit-midrash|beit medrash
 besamim,religious_calendar,active,,,generated:deepseek-flash,
 bracha,religious_calendar,active,,,generated:deepseek-flash,brachah|brakha|braha
 brachot,religious_calendar,active,,,generated:deepseek-flash,brakhot|brahot
@@ -1166,3 +1165,4 @@ bezeq,home_utilities,active,,בזק,dictation-history:2026-10-25,bezek
 hagihon,home_utilities,active,,הגיחון,dictation-history:2026-10-25,gihon|gichon|hagichon
 tevoni,food,active,,טבעוני,manual:daniel-2026-11-12,teva'oni|tiv'oni
 Derekh Hebron,place,active,,דרך חברון,manual:daniel-2026-11-12,Derech Hevron|Hebron Derekh
+betipul,health,active,,בטיפול,manual:daniel-2026-12-06,Betipul|Be Tipul|BeTipul
