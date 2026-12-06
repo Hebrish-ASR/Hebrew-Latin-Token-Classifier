@@ -396,7 +396,6 @@ bituach briut,finance,active,,,round2:deepseek-flash,bituakh briut|bituah briut
 bituach chaim,finance,active,,,round2:deepseek-flash,bituakh khaim|bituah haim
 bituach chova,finance,active,,,round2:deepseek-flash,bituach chovah|bituakh khova|bituah hova
 bituach leumi,finance,active,,,english-hebrew-mixed-sentences,bituach leumih|bituakh leumi|bituah leumi
-bituach menhalim,finance,active,,,english-hebrew-mixed-sentences,bituakh menhalim|bituah menhalim
 bituach nachasim,finance,active,,,round2:deepseek-flash,bituakh nakhasim|bituah nahasim
 bituach tzad gimel,finance,active,,,round2:deepseek-flash,bituakh tzad gimel|bituah tzad gimel|bituach tsad gimel|bituach zad gimel
 dmei avtala,finance,active,,,round2:deepseek-flash,dmei avtalah
@@ -1132,7 +1131,7 @@ teunah,vehicles,active,,,round2:deepseek-flash,teuna
 tipul,vehicles,active,,,round2:deepseek-flash,
 tzad gimel,vehicles,active,,,round2:deepseek-flash,tsad gimel|zad gimel
 shemesh,weather,active,,,english-hebrew-mixed-sentences,shemes
-bituach menahalim,work,active,,,round2:deepseek-flash,bituakh menahalim|bituah menahalim
+bituach menahalim,work,active,,,round2:deepseek-flash,bituakh menahalim|bituah menahalim|bituach menhalim|bituakh menhalim|bituah menhalim
 bruto,work,active,,,round2:deepseek-flash,brutoh
 chok avoda,work,active,,,round2:deepseek-flash,chok avodah|khok avoda|hok avoda
 chozeh avoda,work,active,,,round2:deepseek-flash,chozeh avodah|khozeh avoda|hozeh avoda
