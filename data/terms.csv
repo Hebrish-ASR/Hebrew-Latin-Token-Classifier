@@ -145,7 +145,7 @@ aleichem shalom,colloquial,active,,,generated:deepseek-flash,aleikhem shalom|ale
 aruchat boker,colloquial,active,,,generated:deepseek-flash,arukhat boker|aruhat boker
 aruchat erev,colloquial,active,,,generated:deepseek-flash,arukhat erev|aruhat erev
 aruchat tzohorayim,colloquial,active,,,generated:deepseek-flash,arukhat tzohorayim|aruhat tzohorayim|aruchat tsohorayim|aruchat zohorayim
-b'kitzur,colloquial,active,,,round2:deepseek-flash,bkitzur|bkitsur|bkizur
+bekitzur,colloquial,active,,,round2:deepseek-flash,bkitzur|bkitsur|bkizur|b'kitzur|bekeitzur|bekeitsur|bekeizur
 baal,colloquial,ambiguous,english_homograph,,generated:deepseek-flash,
 baali,colloquial,active,,,generated:deepseek-flash,baalih
 bachur,colloquial,active,,,generated:deepseek-flash,bakhur|bahur
@@ -159,7 +159,6 @@ be'etzem,colloquial,active,,,generated:deepseek-flash,beetzem|beetsem|beezem
 be'ikar,colloquial,active,,,generated:deepseek-flash,beikar
 bediuk,colloquial,active,,,generated:deepseek-flash,
 bekarov,colloquial,active,,,generated:deepseek-flash,
-bekeitzur,colloquial,active,,,generated:deepseek-flash,bekeitsur|bekeizur
 bichlal,colloquial,active,,,round2:deepseek-flash,bikhlal|bihlal
 bo'i,colloquial,active,,,generated:deepseek-flash,boi|boih
 bo'u,colloquial,active,,,generated:deepseek-flash,bou|bouh
@@ -277,10 +276,9 @@ yafeh,colloquial,active,,,generated:deepseek-flash,yafe
 yaffa,colloquial,active,,,generated:deepseek-flash,yaffah
 yalda,colloquial,active,,,generated:deepseek-flash,yaldah
 yalla,colloquial,active,,,generated:deepseek-flash,yallah
-yasher koach,colloquial,active,,,generated:deepseek-flash,yasher koac|yasher koakh|yasher koah
+yasher koach,colloquial,active,,,generated:deepseek-flash,yasher koac|yasher koakh|yasher koah|yishar koach|yishar koac|yishar koakh|yishar koah
 yeladim,colloquial,active,,,generated:deepseek-flash,
 yeled,colloquial,active,,,generated:deepseek-flash,
-yishar koach,colloquial,active,,,generated:deepseek-flash,yishar koac|yishar koakh|yishar koah
 yofi,colloquial,active,,,generated:deepseek-flash,yofih
 yom,colloquial,active,,,generated:deepseek-flash,
 zman,colloquial,active,,,generated:deepseek-flash,
@@ -426,7 +424,7 @@ ptur mas,finance,active,,,round2:deepseek-flash,
 ribit lo tzmuda,finance,active,,,round2:deepseek-flash,ribit lo tzmudah|ribit lo tsmuda|ribit lo zmuda
 ribit tzmuda,finance,active,,,round2:deepseek-flash,ribit tzmudah|ribit tsmuda|ribit zmuda
 tofes,finance,active,,,round2:deepseek-flash,
-tvia,finance,active,,,round2:deepseek-flash,tviah
+tvia,finance,active,,,round2:deepseek-flash,tviah|tviya|tviyah
 zikui mas,finance,active,,,round2:deepseek-flash,
 cholent,food,active,,,english-hebrew-mixed-sentences,kholent|holent
 rugelach,food,active,,,english-hebrew-mixed-sentences,rugelac|rugelakh|rugelah
@@ -460,7 +458,7 @@ itriyot,food_shopping,active,,,generated:deepseek-flash,
 jachnun,food_shopping,active,,,generated:deepseek-flash,jakhnun|jahnun
 kabanos,food_shopping,active,,,generated:deepseek-flash,
 kadaif,food_shopping,active,,,generated:deepseek-flash,
-kanyon,food_shopping,active,,,generated:deepseek-flash,
+kanyon,food_shopping,active,,,generated:deepseek-flash,kenyon
 knafeh,food_shopping,active,,,generated:deepseek-flash,knafe
 kneidlach,food_shopping,active,,,generated:deepseek-flash,kneidlac|kneidlakh|kneidlah
 kolbo,food_shopping,active,,,generated:deepseek-flash,kolboh
@@ -477,7 +475,6 @@ lokshen,food_shopping,active,,,generated:deepseek-flash,
 maafiya,food_shopping,active,,,round2:deepseek-flash,maafiyah
 machsanei hashuk,food_shopping,active,,,generated:deepseek-flash,makhsanei hashuk|mahsanei hashuk
 machsanei lahav,food_shopping,active,,,generated:deepseek-flash,makhsanei lahav|mahsanei lahav
-majadra,food_shopping,active,,,generated:deepseek-flash,majadrah
 malabi,food_shopping,active,,,generated:deepseek-flash,malabih
 malawach,food_shopping,active,,,generated:deepseek-flash,malawac|malawakh|malawah
 malha,food_shopping,active,,,generated:deepseek-flash,malhah
@@ -487,12 +484,11 @@ marak itriyot,food_shopping,active,,,generated:deepseek-flash,
 marak yerek,food_shopping,active,,,generated:deepseek-flash,
 matbucha,food_shopping,active,,,generated:deepseek-flash,matbuchah|matbukha|matbuha
 mekupelet,food_shopping,active,,,generated:deepseek-flash,
-meorav yerushalmi,food_shopping,active,,,generated:deepseek-flash,meorav yerushalmih
+meorav yerushalmi,food_shopping,active,,,generated:deepseek-flash,meorav yerushalmih|meurav yerushalmi|meurav yerushalmih
 merguez,food_shopping,active,,,generated:deepseek-flash,
-meurav yerushalmi,food_shopping,active,,,round2:deepseek-flash,meurav yerushalmih
 miznon,food_shopping,active,,,generated:deepseek-flash,
 msabbaha,food_shopping,active,,,generated:deepseek-flash,msabbahah
-mujaddara,food_shopping,active,,,generated:deepseek-flash,mujaddarah
+mujaddara,food_shopping,active,,,generated:deepseek-flash,mujaddarah|majadra|majadrah
 naknik,food_shopping,active,,,generated:deepseek-flash,
 naknikiyot,food_shopping,active,,,generated:deepseek-flash,
 nitzat haduvdevan,food_shopping,active,,,generated:deepseek-flash,nitsat haduvdevan|nizat haduvdevan
@@ -638,7 +634,6 @@ tor,health,ambiguous,english_homograph,,generated:deepseek-flash,
 trufa,health,active,,,generated:deepseek-flash,trufah
 trufot,health,active,,,generated:deepseek-flash,
 tviot,health,active,,,generated:deepseek-flash,
-tviya,health,active,,,generated:deepseek-flash,tviyah
 tzilum,health,active,,,generated:deepseek-flash,tsilum|zilum
 tzilum raentgen,health,active,,,generated:deepseek-flash,tsilum raentgen|zilum raentgen
 yoledet,health,active,,,generated:deepseek-flash,
@@ -657,7 +652,6 @@ bituach bayit,home_utilities,active,,,generated:deepseek-flash,bituakh bayit|bit
 bituach mivne,home_utilities,active,,,generated:deepseek-flash,bituach mivneh|bituakh mivne|bituah mivne
 chavis,home_utilities,active,,,generated:deepseek-flash,khavis|havis
 chevrat hashmal,home_utilities,active,,,generated:deepseek-flash,khevrat hashmal|hevrat hashmal
-chozeh sachirut,home_utilities,active,,,generated:deepseek-flash,khozeh sakhirut|hozeh sahirut
 dira,home_utilities,active,,,generated:deepseek-flash,dirah
 dirot,home_utilities,active,,,generated:deepseek-flash,
 dli,home_utilities,active,,,generated:deepseek-flash,dlih
@@ -697,7 +691,6 @@ mitbach,home_utilities,active,,,generated:deepseek-flash,mitbac|mitbakh|mitbah
 mizron,home_utilities,active,,,generated:deepseek-flash,
 nura,home_utilities,active,,,generated:deepseek-flash,nurah
 pach ashpa,home_utilities,active,,,generated:deepseek-flash,pach ashpah|pakh ashpa|pah ashpa
-sachirut,home_utilities,active,,,generated:deepseek-flash,sakhirut|sahirut
 sakin,home_utilities,active,,,generated:deepseek-flash,
 salon,home_utilities,ambiguous,english_homograph,,generated:deepseek-flash,
 sapa,home_utilities,active,,,generated:deepseek-flash,sapah
@@ -745,7 +738,6 @@ nezek,legal,active,,,round2:deepseek-flash,
 nitva,legal,active,,,round2:deepseek-flash,nitvah
 ones,legal,ambiguous,english_homograph,,round2:deepseek-flash,
 pidyon,legal,active,,,round2:deepseek-flash,
-pitzuyim,legal,active,,,round2:deepseek-flash,pitsuyim|pizuyim
 praklit,legal,active,,,round2:deepseek-flash,
 psak din,legal,active,,,round2:deepseek-flash,
 shofet,legal,active,,,round2:deepseek-flash,
@@ -794,7 +786,6 @@ machlaka,military,active,,,round2:deepseek-flash,machlakah|makhlaka|mahlaka
 mefaked,military,active,,,round2:deepseek-flash,
 miluim,military,active,,,english-hebrew-mixed-sentences,
 plugah,military,active,,,round2:deepseek-flash,pluga
-ptor,military,active,,,round2:deepseek-flash,
 rav aluf,military,active,,,round2:deepseek-flash,
 rav samal,military,active,,,round2:deepseek-flash,
 rav seren,military,active,,,round2:deepseek-flash,
@@ -820,7 +811,7 @@ tzevet,military,active,,,round2:deepseek-flash,tsevet|zevet
 gina,municipality,ambiguous,english_homograph,,round2:deepseek-flash,ginah
 heter,municipality,active,,,round2:deepseek-flash,
 minhal,municipality,active,,,round2:deepseek-flash,
-ptur,municipality,active,,,round2:deepseek-flash,
+ptur,municipality,active,,,round2:deepseek-flash,ptor
 rishayon iski,municipality,active,,,round2:deepseek-flash,rishayon iskih
 shachen,municipality,active,,,round2:deepseek-flash,shakhen|shahen
 shchenim,municipality,active,,,round2:deepseek-flash,shkhenim|shhenim
@@ -858,7 +849,7 @@ binyan,real_estate,active,,,round2:deepseek-flash,
 chatzer,real_estate,active,,,round2:deepseek-flash,khatzer|hatzer|chatser|chazer
 chelka,real_estate,active,,,round2:deepseek-flash,chelkah|khelka|helka
 choze,real_estate,active,,,round2:deepseek-flash,chozeh|khoze|hoze
-choze sechirut,real_estate,active,,,round2:deepseek-flash,khoze sekhirut|hoze sehirut
+choze sechirut,real_estate,active,,,round2:deepseek-flash,khoze sekhirut|hoze sehirut|chozeh sachirut|khozeh sakhirut|hozeh sahirut|chozeh sechirut
 dmei sechirut,real_estate,active,,,round2:deepseek-flash,dmei sekhirut|dmei sehirut
 gush,real_estate,ambiguous,english_homograph,,round2:deepseek-flash,gus
 hatzaa,real_estate,active,,,round2:deepseek-flash,hatzaah|hatsaa|hazaa
@@ -872,7 +863,7 @@ mechir lamishtaken,real_estate,active,,,round2:deepseek-flash,mekhir lamishtaken
 metavech,real_estate,active,,,round2:deepseek-flash,metavec|metavekh|metaveh
 nadlan,real_estate,active,,,round2:deepseek-flash,
 pinui binui,real_estate,active,,,round2:deepseek-flash,pinui binuih
-sechirut,real_estate,active,,,round2:deepseek-flash,sekhirut|sehirut
+sechirut,real_estate,active,,,round2:deepseek-flash,sekhirut|sehirut|sachirut|sakhirut|sahirut
 shamai,real_estate,active,,,round2:deepseek-flash,shamaih
 shikun,real_estate,active,,,round2:deepseek-flash,
 socher,real_estate,active,,,round2:deepseek-flash,sokher|soher
@@ -967,7 +958,6 @@ hamashbir lazarchan,shopping,active,,,round2:deepseek-flash,hamashbir lazarkhan|
 hanachot,shopping,active,,,round2:deepseek-flash,hanakhot|hanahot
 hashbonit,shopping,active,,,round2:deepseek-flash,
 kartis debit,shopping,active,,,round2:deepseek-flash,
-kenyon,shopping,ambiguous,english_homograph,,round2:deepseek-flash,
 kesef,shopping,active,,,round2:deepseek-flash,
 kimat hinam,shopping,active,,,round2:deepseek-flash,kimat chinam
 kniya,shopping,active,,,round2:deepseek-flash,kniyah
@@ -1150,7 +1140,7 @@ neto,work,active,,,round2:deepseek-flash,netoh
 nikuim,work,active,,,round2:deepseek-flash,
 oved,work,active,,,round2:deepseek-flash,
 piturim,work,active,,,round2:deepseek-flash,
-pitzuim,work,active,,,round2:deepseek-flash,pitsuim|pizuim
+pitzuim,work,active,,,round2:deepseek-flash,pitsuim|pizuim|pitzuyim|pitsuyim|pizuyim
 reayon avoda,work,active,,,round2:deepseek-flash,reayon avodah
 sachar,work,active,,,round2:deepseek-flash,sakhar|sahar
 sachar minimum,work,active,,,round2:deepseek-flash,sakhar minimum|sahar minimum
