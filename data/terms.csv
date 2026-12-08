@@ -279,7 +279,7 @@ yalla,colloquial,active,,,generated:deepseek-flash,yallah
 yasher koach,colloquial,active,,,generated:deepseek-flash,yasher koac|yasher koakh|yasher koah|yishar koach|yishar koac|yishar koakh|yishar koah
 yeladim,colloquial,active,,,generated:deepseek-flash,
 yeled,colloquial,active,,,generated:deepseek-flash,
-yofi,colloquial,active,,,generated:deepseek-flash,yofih
+yofi,colloquial,active,,,generated:deepseek-flash,yofih|yoffi
 yom,colloquial,active,,,generated:deepseek-flash,
 zman,colloquial,active,,,generated:deepseek-flash,
 yom aliyah,commemoration,active,,,english-hebrew-mixed-sentences,yom aliya
@@ -331,8 +331,8 @@ meitzav,education,active,,,round2:deepseek-flash,meitsav|meizav
 menahel,education,active,,,round2:deepseek-flash,
 menahelet,education,active,,,round2:deepseek-flash,
 moed,education,active,,,round2:deepseek-flash,
-moed bet,education,active,,,round2:deepseek-flash,
-morah,education,active,,,round2:deepseek-flash,mora
+mo'ed bet,education,active,,,round2:deepseek-flash,moed bet
+mora,education,active,,,round2:deepseek-flash,morah
 moreh,education,active,,,round2:deepseek-flash,more
 shiur,education,active,,,round2:deepseek-flash,
 shiurim,education,active,,,round2:deepseek-flash,
@@ -397,7 +397,7 @@ bituach leumi,finance,active,,,english-hebrew-mixed-sentences,bituach leumih|bit
 bituach nachasim,finance,active,,,round2:deepseek-flash,bituakh nakhasim|bituah nahasim
 bituach tzad gimel,finance,active,,,round2:deepseek-flash,bituakh tzad gimel|bituah tzad gimel|bituach tsad gimel|bituach zad gimel
 dmei avtala,finance,active,,,round2:deepseek-flash,dmei avtalah
-dmei havraa,finance,active,,,round2:deepseek-flash,dmei havraah
+dmei havra'a,finance,active,,,round2:deepseek-flash,dmei havraah|dmei havraa
 dmei leida,finance,active,,,round2:deepseek-flash,dmei leidah
 dmei machala,finance,active,,,round2:deepseek-flash,dmei machalah|dmei makhala|dmei mahala
 dmei nihul,finance,active,,,round2:deepseek-flash,
@@ -437,7 +437,7 @@ babaganoush,food_shopping,active,,,generated:deepseek-flash,babaganous
 baklava,food_shopping,active,,,generated:deepseek-flash,baklavah
 bamba,food_shopping,active,,,generated:deepseek-flash,bambah
 beytza,food_shopping,active,,,round2:deepseek-flash,beytzah|beytsa|beyza
-bisli,food_shopping,active,,,generated:deepseek-flash,bislih
+Bissli,food_shopping,active,,,generated:deepseek-flash,bislih|Bisli
 botz,food_shopping,active,,,generated:deepseek-flash,boz
 bourekas,food_shopping,active,,,generated:deepseek-flash,
 cafe hafuch,food_shopping,active,,,generated:deepseek-flash,cafe hafuc|cafe hafukh|cafe hafuh
@@ -484,7 +484,7 @@ marak itriyot,food_shopping,active,,,generated:deepseek-flash,
 marak yerek,food_shopping,active,,,generated:deepseek-flash,
 matbucha,food_shopping,active,,,generated:deepseek-flash,matbuchah|matbukha|matbuha
 mekupelet,food_shopping,active,,,generated:deepseek-flash,
-meorav yerushalmi,food_shopping,active,,,generated:deepseek-flash,meorav yerushalmih|meurav yerushalmi|meurav yerushalmih
+meorav yerushalmi,food_shopping,active,,,generated:deepseek-flash,meorav yerushalmih|meurav yerushalmi|meurav yerushalmih|me'orav yerushalmi
 merguez,food_shopping,active,,,generated:deepseek-flash,
 miznon,food_shopping,active,,,generated:deepseek-flash,
 msabbaha,food_shopping,active,,,generated:deepseek-flash,msabbahah
@@ -595,7 +595,7 @@ hardama,health,active,,,generated:deepseek-flash,hardamah
 herayon,health,active,,,generated:deepseek-flash,
 heskem,health,active,,,generated:deepseek-flash,
 hit-hayvut,health,active,,,generated:deepseek-flash,
-horaat keva,health,active,,,generated:deepseek-flash,horaat kevah
+hora'at keva,health,active,,,generated:deepseek-flash,horaat kevah|horaat keva
 infuzia,health,active,,,generated:deepseek-flash,infuziah
 ishur,health,active,,,generated:deepseek-flash,
 kadurim,health,active,,,generated:deepseek-flash,
@@ -757,7 +757,7 @@ beit kafe,leisure,active,,,round2:deepseek-flash,beit kafeh
 breicha,leisure,active,,,round2:deepseek-flash,breichah|breikha|breiha
 chof,leisure,active,,,round2:deepseek-flash,khof|hof
 glida,leisure,active,,,round2:deepseek-flash,glidah
-maayan,leisure,active,,,round2:deepseek-flash,
+Ma'ayan,leisure,active,,,round2:deepseek-flash,maayan
 machane,leisure,active,,,round2:deepseek-flash,machaneh|makhane|mahane
 mangal,leisure,active,,,round2:deepseek-flash,
 misada,leisure,active,,,round2:deepseek-flash,misadah
@@ -864,7 +864,7 @@ metavech,real_estate,active,,,round2:deepseek-flash,metavec|metavekh|metaveh
 nadlan,real_estate,active,,,round2:deepseek-flash,
 pinui binui,real_estate,active,,,round2:deepseek-flash,pinui binuih
 sechirut,real_estate,active,,,round2:deepseek-flash,sekhirut|sehirut|sachirut|sakhirut|sahirut
-shamai,real_estate,active,,,round2:deepseek-flash,shamaih
+Shammai,real_estate,active,,,round2:deepseek-flash,shamaih|shamai
 shikun,real_estate,active,,,round2:deepseek-flash,
 socher,real_estate,active,,,round2:deepseek-flash,sokher|soher
 agunah,religious,active,,,round2:deepseek-flash,aguna
@@ -879,7 +879,7 @@ ketubah,religious,active,,,round2:deepseek-flash,ketuba
 kever,religious,active,,,round2:deepseek-flash,
 kol nidre,religious,active,,,english-hebrew-mixed-sentences,kol nidreh
 machzor,religious,active,,,round2:deepseek-flash,makhzor|mahzor
-mikve,religious,active,,,english-hebrew-mixed-sentences,mikveh
+mikveh,religious,active,,,english-hebrew-mixed-sentences,mikve
 mohel,religious,active,,,round2:deepseek-flash,
 netilat yadayim,religious,active,,,round2:deepseek-flash,
 pidyon haben,religious,active,,,english-hebrew-mixed-sentences,
@@ -936,7 +936,7 @@ nichum aveilim,religious_calendar,active,,,generated:deepseek-flash,nikhum aveil
 parsha,religious_calendar,active,,,generated:deepseek-flash,parshah
 sefer torah,religious_calendar,active,,,generated:deepseek-flash,sefer tora
 selichot,religious_calendar,active,,,generated:deepseek-flash,selikhot|selihot
-seudah,religious_calendar,active,,,generated:deepseek-flash,seuda
+seuda,religious_calendar,active,,,generated:deepseek-flash,seudah
 shacharit,religious_calendar,active,,,generated:deepseek-flash,shakharit|shaharit
 shamash,religious_calendar,active,,,generated:deepseek-flash,shamas
 shemini atzeret,religious_calendar,active,,,generated:deepseek-flash,shemini atseret|shemini azeret
@@ -979,7 +979,7 @@ shufersal,shopping,active,,,english-hebrew-mixed-sentences,
 shuk hayir,shopping,active,,,round2:deepseek-flash,
 tashlum,shopping,active,,,round2:deepseek-flash,
 tashlumim,shopping,active,,,round2:deepseek-flash,
-beseder,slang,active,,,english-hebrew-mixed-sentences,
+beseder,slang,active,,,english-hebrew-mixed-sentences,b'seder
 combina,slang,active,,,english-hebrew-mixed-sentences,combinah
 freier,slang,active,,,english-hebrew-mixed-sentences,
 shtuyot,slang,active,,,english-hebrew-mixed-sentences,
@@ -1087,7 +1087,7 @@ tachanat otobus,transport_geography,active,,,generated:deepseek-flash,takhanat o
 tachanat sherut,transport_geography,active,,,generated:deepseek-flash,takhanat sherut|tahanat sherut
 tachanot,transport_geography,active,,,generated:deepseek-flash,takhanot|tahanot
 toda,transport_geography,active,,,generated:deepseek-flash,todah
-toda raba,transport_geography,active,,,generated:deepseek-flash,toda rabah
+toda raba,transport_geography,active,,,generated:deepseek-flash,toda rabah|todah rabah
 tzomet,transport_geography,active,,,generated:deepseek-flash,tsomet|zomet
 yamin,transport_geography,active,,,generated:deepseek-flash,
 yamina,transport_geography,active,,,generated:deepseek-flash,yaminah
